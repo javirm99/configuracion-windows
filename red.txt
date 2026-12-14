@@ -1,0 +1,1 @@
+Configurar IP estatica en Panel de control > Redes
