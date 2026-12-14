@@ -1,1 +1,2 @@
 Configurar IP estatica en Panel de control > Redes
+Configurar DNS 8.8.8.8 y 8.8.4.4
