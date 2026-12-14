@@ -1,0 +1,2 @@
+Crear usuario local desde Configuracion > Cuentas
+Cambiar tipo de cuenta a administrador
