@@ -1,1 +1,2 @@
 Activar Windows Update
+Programar horas activas para reinicios
